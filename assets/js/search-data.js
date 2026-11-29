@@ -51,18 +51,7 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/trl-reading-group/";
               },
-            },{id: "post-our-contributions-to-the-state-of-tabular-ai-report",
-        
-          title: "Our contributions to the State of Tabular AI Report",
-        
-        description: "The State of Tabular AI Report (by Probabl) came out featuring contributions from our lab!",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/State-of-Tabular-AI-coverage/";
-          
-        },
-      },{id: "post-lab-retreat-amp-visit-soda-in-paris",
+            },{id: "post-lab-retreat-amp-visit-soda-in-paris",
         
           title: "Lab Retreat &amp; Visit SODA in Paris",
         
@@ -156,6 +145,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/20261020/";
+            },},{id: "news-our-contributions-to-the-state-of-tabular-ai-report",
+          title: 'Our contributions to the State of Tabular AI Report',
+          description: "The State of Tabular AI Report (by Probabl) came out featuring contributions from our lab!",
+          section: "News",handler: () => {
+              window.location.href = "/news/20261124/";
+            },},{id: "news-tabular-ai-ellis-summer-school-in-amsterdam",
+          title: 'Tabular AI ELLIS Summer School in Amsterdam!',
+          description: "Mark your calendars for the first Tabular AI ELLIS Summer School on 31 May, 1 June, and 2 June in Amsterdam.",
+          section: "News",handler: () => {
+              window.location.href = "/news/20261129/";
             },},{id: "people-aeciosantos",
           title: 'Aeciosantos',
           description: "",
