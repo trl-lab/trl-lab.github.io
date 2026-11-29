@@ -51,7 +51,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/trl-reading-group/";
               },
-            },{id: "post-lab-retreat-amp-visit-soda-in-paris",
+            },{id: "post-our-contributions-to-the-state-of-tabular-ai-report",
+        
+          title: "Our contributions to the State of Tabular AI Report",
+        
+        description: "The State of Tabular AI Report (by Probabl) came out featuring contributions from our lab!",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/State-of-Tabular-AI-coverage/";
+          
+        },
+      },{id: "post-lab-retreat-amp-visit-soda-in-paris",
         
           title: "Lab Retreat &amp; Visit SODA in Paris",
         
