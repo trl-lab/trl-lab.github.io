@@ -11,6 +11,9 @@ profiles:
 
   - align: right
     content: seminar_talks/202612.md
+  
+  - align: right
+    content: seminar_talks/202701.md
 
   - align: right
     content: seminar_talks/past-talks.md
