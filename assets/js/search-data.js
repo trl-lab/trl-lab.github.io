@@ -165,6 +165,11 @@ ninja.data = [{
           description: "",
           section: "People",handler: () => {
               window.location.href = "/people/ahmedomar/";
+            },},{id: "people-bentezuijdam",
+          title: 'Bentezuijdam',
+          description: "",
+          section: "People",handler: () => {
+              window.location.href = "/people/bentezuijdam/";
             },},{id: "people-corneliuswolff",
           title: 'Corneliuswolff',
           description: "",
